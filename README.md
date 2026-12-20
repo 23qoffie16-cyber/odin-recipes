@@ -1,24 +1,36 @@
 # Odin Recipes
 
-## Introduction
+# Recipes Project
 
-This is my first project in The Odin Project Foundations course.
+This is my first HTML project as part of The Odin Project Foundations course.
 
-The project involves creating a simple recipes website using HTML.
+## About the Project
 
-The website will contain a homepage with links to different food recipes. Each recipe page will include images, ingredients, and instructions on how to prepare the food.
+The project is a simple recipe website containing three recipes:
+
+- Fruit Salad
+- Muffin Pizza
+- Cowboy Soup
+
+Each recipe page includes:
+- An image of the finished dish.
+- A description of the recipe.
+- A list of ingredients.
+- Step-by-step cooking instructions.
 
 ## Skills Demonstrated
 
-By completing this project, I will demonstrate my ability to:
+Through this project, I have practised:
 
-- Create HTML documents.
-- Use headings and paragraphs.
-- Create links between webpages.
-- Add images to webpages.
-- Create ordered and unordered lists.
-- Organise files and directories.
-- Use Git to track changes.
-- Use GitHub to store my project.
+- Creating HTML boilerplate.
+- Working with headings and paragraphs.
+- Adding images and links.
+- Creating ordered and unordered lists.
+- Using relative file paths.
+- Organising files and folders.
+
+## Author
+
+Created as part of my journey learning web development through The Odin Project.
 
 
